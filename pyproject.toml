@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "promptwarden"
+version = "0.1.0"
+description = "Prompt injection & tool call security middleware for agentic LLM systems"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Ashish Sharda", email = "ashishjsharda@gmail.com" }]
+keywords = ["llm", "security", "prompt-injection", "agents", "ai-safety", "langchain", "langgraph"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Security",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "pytest-cov", "ruff", "mypy"]
+langchain = ["langchain-core>=0.1.0"]
+openai = ["openai>=1.0.0"]
+
+[project.urls]
+Homepage = "https://github.com/ashishjsharda/promptwarden"
+Repository = "https://github.com/ashishjsharda/promptwarden"
+Issues = "https://github.com/ashishjsharda/promptwarden/issues"
+Documentation = "https://github.com/ashishjsharda/promptwarden#readme"
+
+[tool.hatch.build.targets.wheel]
+packages = ["promptwarden"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
