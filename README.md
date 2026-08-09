@@ -3,6 +3,7 @@
 **Prompt injection & tool call security middleware for agentic LLM systems.**
 
 [![PyPI version](https://badge.fury.io/py/promptwarden.svg)](https://badge.fury.io/py/promptwarden)
+[![Downloads](https://static.pepy.tech/badge/promptwarden)](https://pepy.tech/project/promptwarden)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 
